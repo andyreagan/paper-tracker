@@ -1,0 +1,381 @@
+# My papers, newest first. The arXiv id is the key; every paper has one.
+# cv = false keeps a paper out of the exports.
+
+[[paper]]
+arxiv = "2008.13078"
+openalex = "W3081908160"
+doi = "10.1371/journal.pcsy.0000077"
+title = "Probability-turbulence divergence: A tunable allotaxonometric instrument for comparing heavy-tailed type-probability distributions"
+authors = ["Peter Sheridan Dodds", "Joshua R. Minot", "Michael Arnold", "Thayer Alshaabi", "Jane L. Adams", "Andrew J. Reagan", "Christopher M. Danforth"]
+published = 2026-07-02
+venue = "PLOS Complex Systems"
+volume = "3"
+issue = "7"
+pages = "e0000077"
+image = "2021-12-29-10-05-Screen-Shot-2021-12-29-at-10-05-04-AM-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "2110.06847"
+openalex = "W7160389623"
+doi = "10.1126/sciadv.adr4039"
+title = "Ousiometrics: The essence of meaning aligns with a power-danger-structure framework instead of valence-arousal-dominance"
+authors = ["Peter Sheridan Dodds", "Thayer Alshaabi", "Mikaela Irene Fudolig", "Julia Witte Zimmerman", "Juniper L. Lovato", "Shawn Beaulieu", "Joshua R. Minot", "Michael Arnold", "Andrew J. Reagan", "Christopher M. Danforth"]
+published = 2026-05-06
+venue = "Science Advances"
+volume = "12"
+issue = "19"
+pages = "eadr4039"
+image = "2021-12-29-10-02-Screen-Shot-2021-12-29-at-10-01-44-AM-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "2002.09770"
+openalex = "W4386845692"
+doi = "10.1140/epjds/s13688-023-00400-x"
+title = "Allotaxonometry and rank-turbulence divergence: a universal instrument for comparing complex systems"
+authors = ["Peter Sheridan Dodds", "Joshua R. Minot", "Michael Arnold", "Thayer Alshaabi", "Jane L. Adams", "David Rushing Dewhurst", "Tyler J. Gray", "Morgan R. Frank", "Andrew J. Reagan", "Christopher M. Danforth"]
+published = 2023-09-19
+venue = "EPJ Data Science"
+volume = "12"
+issue = "1"
+pages = "37"
+image = "2021-12-29-10-26-Screen-Shot-2021-12-29-at-10-24-29-AM-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1910.00149"
+openalex = "W2978895048"
+doi = "10.51685/jqd.2022.004"
+title = "Fame and Ultrafame: Measuring and comparing daily levels of ‘being talked about’ for United States’ presidents, their rivals, God, countries, and K-pop"
+authors = ["Peter Sheridan Dodds", "Joshua R. Minot", "Michael Arnold", "Thayer Alshaabi", "Jane L. Adams", "David Rushing Dewhurst", "Andrew J. Reagan", "Christopher M. Danforth"]
+published = 2022-02-27
+venue = "Journal of Quantitative Description: Digital Media"
+volume = "2"
+image = "2021-12-29-10-28-Screen-Shot-2021-12-29-at-10-27-32-AM-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "2008.07301"
+openalex = "W3049743830"
+doi = "10.1371/journal.pone.0260592"
+title = "Computational timeline reconstruction of the stories surrounding Trump: Story turbulence, narrative control, and collective chronopathy"
+authors = ["Peter Sheridan Dodds", "Joshua R. Minot", "Michael Arnold", "Thayer Alshaabi", "Jane L. Adams", "Andrew J. Reagan", "Christopher M. Danforth"]
+published = 2021-12-08
+venue = "PLOS ONE"
+volume = "16"
+issue = "12"
+pages = "e0260592"
+image = "2021-12-29-10-11-Screen-Shot-2021-12-29-at-10-11-05-AM-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "2007.12988"
+openalex = "W3045117433"
+doi = "10.1126/sciadv.abe6534"
+title = "Storywrangler: A massive exploratorium for sociolinguistic, cultural, socioeconomic, and political timelines using Twitter"
+authors = ["Thayer Alshaabi", "Jane L. Adams", "Michael Arnold", "Joshua R. Minot", "David Rushing Dewhurst", "Andrew J. Reagan", "Christopher M. Danforth", "Peter Sheridan Dodds"]
+published = 2021-07-16
+venue = "Science Advances"
+volume = "7"
+issue = "29"
+pages = "eabe6534"
+image = "2021-12-29-10-18-Screen-Shot-2021-12-29-at-10-17-22-AM-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "2008.02250"
+openalex = "W3047315229"
+doi = "10.1140/epjds/s13688-021-00260-3"
+title = "Generalized word shift graphs: a method for visualizing and explaining pairwise comparisons between texts"
+authors = ["Ryan J. Gallagher", "Morgan R. Frank", "Lewis Mitchell", "Aaron J. Schwartz", "Andrew J. Reagan", "Christopher M. Danforth", "Peter Sheridan Dodds"]
+published = 2021-01-19
+venue = "EPJ Data Science"
+volume = "10"
+issue = "1"
+pages = "4"
+image = "2021-12-29-10-14-Screen-Shot-2021-12-29-at-10-13-42-AM-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "2003.12614"
+openalex = "W3013687394"
+doi = "10.1371/journal.pone.0244476"
+title = "How the world’s collective attention is being paid to a pandemic: COVID-19 related n-gram time series for 24 languages on Twitter"
+authors = ["Thayer Alshaabi", "Michael Arnold", "Joshua R. Minot", "Jane L. Adams", "David Rushing Dewhurst", "Andrew J. Reagan", "Roby Muhamad", "Christopher M. Danforth", "Peter Sheridan Dodds"]
+published = 2021-01-06
+venue = "PLOS ONE"
+volume = "16"
+issue = "1"
+pages = "e0244476"
+image = "2021-12-29-10-22-Screen-Shot-2021-12-29-at-10-21-24-AM-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "2008.11305"
+openalex = "W3080922588"
+title = "Long-term word frequency dynamics derived from Twitter are corrupted: A bespoke approach to detecting and removing pathologies in ensembles of time series"
+authors = ["Peter Sheridan Dodds", "Joshua R. Minot", "Michael Arnold", "Thayer Alshaabi", "Jane L. Adams", "David Rushing Dewhurst", "Andrew J. Reagan", "Christopher M. Danforth"]
+published = 2020-08-25
+venue = "Preprint"
+image = "2021-12-29-10-08-Screen-Shot-2021-12-29-at-10-07-06-AM-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1806.07451"
+openalex = "W2898175534"
+doi = "10.1371/journal.pone.0210484"
+title = "Social media usage patterns during natural hazards"
+authors = ["Meredith T. Niles", "Benjamin Freixas Emery", "Andrew J. Reagan", "Peter Sheridan Dodds", "Christopher M. Danforth"]
+published = 2019-02-13
+venue = "PLOS ONE"
+volume = "14"
+issue = "2"
+pages = "e0210484"
+image = "2020-01-09-11-08-niles2019social-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1803.09745"
+openalex = "W2795277328"
+doi = "10.1371/journal.pone.0209651"
+title = "English verb regularization in books and tweets"
+authors = ["Tyler J. Gray", "Andrew J. Reagan", "Peter Sheridan Dodds", "Christopher M. Danforth"]
+published = 2018-12-28
+venue = "PLOS ONE"
+volume = "13"
+issue = "12"
+pages = "e0209651"
+image = "2018-09-01-15-27-2018-gray-verbs-200x200-rounded.jpg"
+cv = true
+
+[[paper]]
+arxiv = "1606.06820"
+openalex = "W2469199904"
+doi = "10.1371/journal.pone.0195644"
+title = "Divergent discourse between protests and counter-protests: #BlackLivesMatter and #AllLivesMatter"
+authors = ["Ryan J. Gallagher", "Andrew J. Reagan", "Christopher M. Danforth", "Peter Sheridan Dodds"]
+published = 2018-04-18
+venue = "PLOS ONE"
+volume = "13"
+issue = "4"
+pages = "e0195644"
+image = "2016-06-23-11-26-Screen-Shot-2016-06-23-at-11-25-49-AM-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1712.06163"
+openalex = "W2621348741"
+title = "Towards a science of human stories: using sentiment analysis and emotional arcs to understand the building blocks of complex social systems"
+authors = ["Andrew J. Reagan"]
+published = 2017-12-17
+venue = "PhD thesis, University of Vermont"
+image = "2021-12-29-10-31-Screen-Shot-2021-12-29-at-10-31-33-AM-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1512.00531"
+openalex = "W2766766691"
+doi = "10.1140/epjds/s13688-017-0121-9"
+title = "Sentiment analysis methods for understanding large-scale texts: a case for using continuum-scored words and word shift graphs"
+authors = ["Andrew J. Reagan", "Christopher M. Danforth", "Brian F. Tivnan", "Jake Ryland Williams", "Peter Sheridan Dodds"]
+published = 2017-10-30
+venue = "EPJ Data Science"
+volume = "6"
+issue = "1"
+pages = "28"
+image = "2015-12-08-15-10-Screenshot-2015-12-08-15-09-04-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1608.07740"
+openalex = "W2512937600"
+doi = "10.1038/s41598-017-12961-9"
+title = "Forecasting the onset and course of mental illness with Twitter data"
+authors = ["Andrew G. Reece", "Andrew J. Reagan", "Katharina L. M. Lix", "Peter Sheridan Dodds", "Christopher M. Danforth", "Ellen J. Langer"]
+published = 2017-10-11
+venue = "Scientific Reports"
+volume = "7"
+issue = "1"
+pages = "13006"
+image = "2016-09-03-13-35-Screen-Shot-2016-09-03-at-1-33-24-PM-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1608.06313"
+openalex = "W2514506604"
+doi = "10.1103/physreve.95.052301"
+title = "Simon's fundamental rich-get-richer model entails a dominant first-mover advantage"
+authors = ["Peter Sheridan Dodds", "David Rushing Dewhurst", "Fletcher F. Hazlehurst", "Colin M. Van Oort", "Lewis Mitchell", "Andrew J. Reagan", "Jake Ryland Williams", "Christopher M. Danforth"]
+published = 2017-05-01
+venue = "Physical Review E"
+volume = "95"
+issue = "5"
+pages = "052301"
+image = "2016-08-24-06-52-2016-dodds-rich-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1507.05098"
+openalex = "W2963795346"
+doi = "10.1371/journal.pone.0168893"
+title = "The Lexicocalorimeter: Gauging public health through caloric input and output on social media"
+authors = ["Sharon E. Alajajian", "Jake Ryland Williams", "Andrew J. Reagan", "Stephen C. Alajajian", "Morgan R. Frank", "Lewis Mitchell", "Jacob Lahne", "Christopher M. Danforth", "Peter Sheridan Dodds"]
+published = 2017-02-10
+venue = "PLOS ONE"
+volume = "12"
+issue = "2"
+pages = "e0168893"
+image = "2018-05-21-11-20-Screen-Shot-2018-05-21-at-11-15-23-AM-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1606.07772"
+openalex = "W2469055036"
+doi = "10.1140/epjds/s13688-016-0093-1"
+title = "The emotional arcs of stories are dominated by six basic shapes"
+authors = ["Andrew J. Reagan", "Lewis Mitchell", "Dilan Kiley", "Christopher M. Danforth", "Peter Sheridan Dodds"]
+published = 2016-11-04
+venue = "EPJ Data Science"
+volume = "5"
+issue = "1"
+pages = "31"
+image = "2016-07-02-15-20-harry-potter-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1608.02024"
+openalex = "W2483590864"
+title = "Public Opinion Polling with Twitter"
+authors = ["Emily M. Cody", "Andrew J. Reagan", "Peter Sheridan Dodds", "Christopher M. Danforth"]
+published = 2016-08-05
+venue = "Preprint"
+image = "2016-08-09-06-58-Screen-Shot-2016-08-08-at-8-39-24-PM-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1507.03886"
+openalex = "W1921398205"
+doi = "10.1103/physreve.93.052314"
+title = "Game story space of professional sports: Australian rules football"
+authors = ["Dilan Kiley", "Andrew J. Reagan", "Lewis Mitchell", "Christopher M. Danforth", "Peter Sheridan Dodds"]
+published = 2016-05-27
+venue = "Physical Review E"
+volume = "93"
+issue = "5"
+pages = "052314"
+image = "2015-08-03-10-42-sports-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1508.05938"
+openalex = "W2380570749"
+doi = "10.1371/journal.pone.0154184"
+title = "Tracking Climate Change through the Spatiotemporal Dynamics of the Teletherms, the Statistically Hottest and Coldest Days of the Year"
+authors = ["Peter Sheridan Dodds", "Lewis Mitchell", "Andrew J. Reagan", "Christopher M. Danforth"]
+published = 2016-05-11
+venue = "PLOS ONE"
+volume = "11"
+issue = "5"
+pages = "e0154184"
+image = "2015-10-26-20-07-2015-teletherm-200x200-rounded.jpg"
+cv = true
+
+[[paper]]
+arxiv = "1510.03389"
+openalex = "W2242386215"
+doi = "10.1371/journal.pone.0148134"
+title = "Predicting Flow Reversals in a Computational Fluid Dynamics Simulated Thermosyphon Using Data Assimilation"
+authors = ["Andrew J. Reagan", "Yves C. Dubief", "Peter Sheridan Dodds", "Christopher M. Danforth"]
+published = 2016-02-05
+venue = "PLOS ONE"
+volume = "11"
+issue = "2"
+pages = "e0148134"
+image = "2015-10-14-12-40-Screenshot-2015-10-14-12-40-15-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1601.07969"
+openalex = "W2514946965"
+title = "Zipf's law is a consequence of coherent language production"
+authors = ["Jake Ryland Williams", "James P. Bagrow", "Andrew J. Reagan", "Sharon E. Alajajian", "Christopher M. Danforth", "Peter Sheridan Dodds"]
+published = 2016-01-29
+venue = "Preprint"
+image = "2018-05-21-09-43-Screen-Shot-2018-05-21-at-9-40-09-AM-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1505.03804"
+openalex = "W2121556199"
+doi = "10.1371/journal.pone.0136092"
+title = "Climate Change Sentiment on Twitter: An Unsolicited Public Opinion Poll"
+authors = ["Emily M. Cody", "Andrew J. Reagan", "Lewis Mitchell", "Peter Sheridan Dodds", "Christopher M. Danforth"]
+published = 2015-08-20
+venue = "PLOS ONE"
+volume = "10"
+issue = "8"
+pages = "e0136092"
+image = "2015-07-31-11-24-climate-change-twitter-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1505.06750"
+openalex = "W1534673925"
+doi = "10.1073/pnas.1505647112"
+title = "Reply to Garcia et al.: Common mistakes in measuring frequency-dependent word characteristics"
+authors = ["Peter Sheridan Dodds", "Eric M. Clark", "Suma Desu", "Morgan R. Frank", "Andrew J. Reagan", "Jake Ryland Williams", "Lewis Mitchell", "Kameron Decker Harris", "Isabel M. Kloumann", "James P. Bagrow", "Karine Megerdoomian", "Matthew T. McMahon", "Brian F. Tivnan", "Christopher M. Danforth"]
+published = 2015-05-21
+venue = "Proceedings of the National Academy of Sciences"
+volume = "112"
+issue = "23"
+pages = "E2984–E2985"
+image = "2015-08-03-10-52-reply-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1406.3855"
+openalex = "W2022792389"
+doi = "10.1073/pnas.1411678112"
+title = "Human language reveals a universal positivity bias"
+authors = ["Peter Sheridan Dodds", "Eric M. Clark", "Suma Desu", "Morgan R. Frank", "Andrew J. Reagan", "Jake Ryland Williams", "Lewis Mitchell", "Kameron Decker Harris", "Isabel M. Kloumann", "James P. Bagrow", "Karine Megerdoomian", "Matthew T. McMahon", "Brian F. Tivnan", "Christopher M. Danforth"]
+published = 2015-02-09
+venue = "Proceedings of the National Academy of Sciences"
+volume = "112"
+issue = "8"
+pages = "2389–2394"
+image = "2015-08-03-10-57-big-happy-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1307.2278"
+openalex = "W1982532518"
+doi = "10.1371/journal.pone.0098876"
+title = "Collective Philanthropy: Describing and Modeling the Ecology of Giving"
+authors = ["William L. Gottesman", "Andrew J. Reagan", "Peter Sheridan Dodds"]
+published = 2014-07-01
+venue = "PLOS ONE"
+volume = "9"
+issue = "7"
+pages = "e98876"
+image = "2015-08-01-10-48-collective-philanthropy-200x200-rounded.png"
+cv = true
+
+[[paper]]
+arxiv = "1312.6122"
+openalex = "W2107867072"
+title = "Shadow networks: Discovering hidden nodes with models of information flow"
+authors = ["James P. Bagrow", "Suma Desu", "Morgan R. Frank", "Narine Manukyan", "Lewis Mitchell", "Andrew J. Reagan", "Eric Bloedorn", "Lashon B. Booker", "L. Karl Branting", "Michael J. Smith", "Brian F. Tivnan", "Christopher M. Danforth", "Peter Sheridan Dodds", "Joshua Bongard"]
+published = 2013-12-20
+venue = "Preprint"
+image = "2015-08-01-10-45-shadow-networks-200x200-rounded.png"
+cv = true
+
+[[paper]]
+# Master's thesis. Same title as 1510.03389; OpenAlex merges the two, so no id here.
+arxiv = "1312.2142"
+title = "Predicting Flow Reversals in a Computational Fluid Dynamics Simulated Thermosyphon using Data Assimilation"
+authors = ["Andrew J. Reagan"]
+published = 2013-12-07
+venue = "Master's thesis, University of Vermont"
+cv = false  # listed under Education on the CV
