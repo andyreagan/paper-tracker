@@ -13,6 +13,7 @@
 """
 import csv
 import datetime
+import html
 import json
 import pathlib
 import re
@@ -149,6 +150,17 @@ def org_list(papers):
     date, counts = latest_counts()
     out = [f"{len(papers)} papers, cited {sum(counts.values()):,} times "
            f"([[https://openalex.org/{OPENALEX_AUTHOR}][OpenAlex]], {date}).", ""]
+    # cards first (same markup as the #+GALLERY cards on the blog), then the list
+    out += ["#+BEGIN_EXPORT html", '<div class="gallery">']
+    for p in papers:
+        n = counts[p["arxiv"]]
+        detail = f"{p['published'].year}" + (f" · cited {n:,}" if n else "")
+        img = (f'<img loading="lazy" src="media/papers/{p["image"].replace("-200x200-rounded", "")}" alt="">'
+               if p.get("image") else '<span class="gallery-noimg"></span>')
+        out.append(f'<a class="gallery-card" href="{html.escape(url(p))}">{img}'
+                   f'<span class="gallery-name">{html.escape(p["title"].split(":")[0])}'
+                   f' <span class="gallery-years">{detail}</span></span></a>')
+    out += ["</div>", "#+END_EXPORT", ""]
     for p in papers:
         n = counts[p["arxiv"]]
         cited = (f" [[https://openalex.org/works?filter=cites:{p['openalex']}]"
